@@ -445,6 +445,22 @@ form.wl-stage > .btn-dark { display: flex; width: fit-content; margin: 14px auto
   .brand { margin-top: 40px; }
   .logos { margin-top: 48px; }
   .stats { gap: 28px; margin-top: 40px; }
+
+  /* The hero is taller than the screen on a phone, so a glow spread over
+     its whole height washes out. Pin both layers to the bottom instead. */
+  .wash {
+    top: auto;
+    height: 112vh;
+    background: radial-gradient(ellipse 170% 56% at 50% 110%,
+      rgba(108, 123, 233, .42) 0%,
+      rgba(108, 123, 233, 0) 72%);
+  }
+
+  .glow {
+    top: auto;
+    height: 104vh;
+    filter: blur(30px);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

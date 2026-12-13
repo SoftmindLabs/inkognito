@@ -149,6 +149,7 @@
   ];
 
   var w = 1, h = 1;
+  var boost = 1;
   var at = { x: .5, y: .78 };
   var to = { x: .5, y: .78 };
 
@@ -157,6 +158,9 @@
     h = Math.max(1, Math.round(canvas.offsetHeight * SCALE));
     canvas.width = w;
     canvas.height = h;
+    // phones get a denser glow — there is no cursor to animate it,
+    // so it has to carry on colour alone
+    boost = canvas.offsetWidth <= 720 ? 1.75 : 1;
   }
 
   function paint(time) {
@@ -176,7 +180,7 @@
       var cr = b.r * w;
 
       var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, cr);
-      g.addColorStop(0, 'rgba(' + b.c + ',' + b.a + ')');
+      g.addColorStop(0, 'rgba(' + b.c + ',' + Math.min(1, b.a * boost) + ')');
       g.addColorStop(1, 'rgba(' + b.c + ',0)');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, w, h);
@@ -184,6 +188,9 @@
   }
 
   window.addEventListener('resize', resize);
+  if (window.ResizeObserver) {
+    new ResizeObserver(resize).observe(hero);
+  }
   resize();
 
   if (reduce) {
