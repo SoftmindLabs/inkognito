@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkognito — Executive-led LinkedIn content for B2B tech</title>
+<meta name="description" content="Inkognito turns your leadership team's expertise into LinkedIn content that books qualified sales calls. Join the waitlist for three months for the price of two.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wash" aria-hidden="true"></div>
+  <canvas class="glow" id="glow" aria-hidden="true"></canvas>
+
+  <div class="shell hero-inner">
+    <span class="pill">Waitlist · pre-launch · January 2027</span>
+
+    <!-- Drop your real logo in here when you have it:
+         <img class="brand-logo" src="logo.svg" alt="Inkognito"> -->
+    <div class="brand">
+      <span class="brand-word">Inkognito</span>
+    </div>
+
+    <p class="eyebrow">Executive-led LinkedIn content for B2B tech companies</p>
+
+    <h1 class="h1">Turn Your Expertise Into 12+ Qualified Sales Calls Every Month.</h1>
+
+    <p class="lede">Without asking your executives to write posts, chase trends, or spend hours on cold outreach.</p>
+    <p class="sub">Inkognito handles the strategy, ghostwriting, and distribution across your leadership team, turning their expertise into content designed to attract decision-makers and start qualified sales conversations.</p>
+
+    <!-- ---- waitlist form (hero) ---- -->
+    <div class="wl" data-wl data-prefix="hero">
+      <div class="wl-meta">
+        <span class="wl-eyebrow">Inkognito Labs · Waitlist</span>
+        <span class="wl-step" data-wl-step>Step 1 of 2</span>
+      </div>
+      <div class="wl-bars" aria-hidden="true">
+        <span class="wl-bar is-on"></span>
+        <span class="wl-bar" data-wl-bar2></span>
+      </div>
+
+      <form class="wl-stage" data-wl-s1 novalidate>
+        <label class="lbl" for="hero-email">Work email</label>
+        <input class="field" id="hero-email" name="email" type="email" autocomplete="email" placeholder="you@company.com">
+        <p class="err" data-wl-err hidden></p>
+        <button class="btn btn-dark" type="submit">Get Early Access <span aria-hidden="true">&#8594;</span></button>
+      </form>
+
+      <form class="wl-stage card" data-wl-s2 hidden novalidate>
+        <div class="row2">
+          <div>
+            <label class="lbl" for="hero-first">First name</label>
+            <input class="field" id="hero-first" name="first_name" type="text" autocomplete="given-name" placeholder="Your name">
+          </div>
+          <div>
+            <label class="lbl" for="hero-company">Company name</label>
+            <input class="field" id="hero-company" name="company" type="text" autocomplete="organization" placeholder="Company">
+          </div>
+        </div>
+
+        <div class="fld">
+          <label class="lbl" for="hero-site">Company website</label>
+          <input class="field" id="hero-site" name="website" type="text" autocomplete="url" placeholder="yourcompany.com">
+        </div>
+
+        <fieldset class="group">
+          <legend class="lbl">What's your role?</legend>
+          <label class="opt"><input type="radio" name="hero-role" value="Founder / CEO"><span>Founder / CEO</span></label>
+          <label class="opt"><input type="radio" name="hero-role" value="Marketing / Growth Leader"><span>Marketing / Growth Leader</span></label>
+          <label class="opt"><input type="radio" name="hero-role" value="Other Executive"><span>Other Executive</span></label>
+          <label class="opt"><input type="radio" name="hero-role" value="Other"><span>Other</span></label>
+        </fieldset>
+
+        <div class="fld">
+          <label class="lbl" for="hero-rev">What's your company's annual revenue?</label>
+          <select class="field" id="hero-rev" name="revenue">
+            <option value="">Select a range</option>
+            <option>Under $1M</option>
+            <option>$1M – $5M</option>
+            <option>$5M – $20M</option>
+            <option>$20M+</option>
+          </select>
+        </div>
+
+        <fieldset class="group">
+          <legend class="lbl">What's your biggest LinkedIn challenge?</legend>
+          <label class="opt"><input type="radio" name="hero-challenge" value="Our executives rarely post consistently"><span>Our executives rarely post consistently</span></label>
+          <label class="opt"><input type="radio" name="hero-challenge" value="Our content isn't generating sales conversations"><span>Our content isn't generating sales conversations</span></label>
+          <label class="opt"><input type="radio" name="hero-challenge" value="We don't have the time or team to manage it"><span>We don't have the time or team to manage it</span></label>
+          <label class="opt"><input type="radio" name="hero-challenge" value="We're starting from scratch"><span>We're starting from scratch</span></label>
+        </fieldset>
+
+        <div class="actions">
+          <button class="btn btn-ghost" type="button" data-wl-back><span aria-hidden="true">&#8592;</span> Back</button>
+          <button class="btn btn-dark grow" type="submit" data-wl-send disabled>Join the Waitlist <span aria-hidden="true">&#8594;</span></button>
+        </div>
+      </form>
+
+      <div class="wl-stage card done" data-wl-done hidden>
+        <div class="done-top">
+          <span class="tick" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+          </span>
+          <h2 class="done-h">You're on the list!</h2>
+        </div>
+        <p>Thanks for joining the Inkognito founding waitlist.</p>
+        <p>You're now in line for our 3-months-for-the-price-of-2 launch offer, subject to eligibility when applications open.</p>
+        <p>We'll be in touch with launch details and next steps.</p>
+        <p>In the meantime, keep building. We'll handle the LinkedIn part soon.</p>
+        <div class="recap">
+          <p class="recap-h">Preview only — nothing was sent</p>
+          <pre class="recap-body" data-wl-recap></pre>
+          <button class="btn btn-ghost sm" type="button" data-wl-copy>Copy my answers</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="fine">No payment required to join the waitlist. A three-month engagement is required to redeem the offer.</p>
+
+    <!-- ---- social proof ---- -->
+    <section class="logos">
+      <p class="logos-h">Our team of writers are trusted by leaders from</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <div class="marquee-half">
+            <span>Microsoft</span><span>Digitzs</span><span>Delevit</span><span>Oracle</span><span>Social Snowball</span><span>Attentive</span><span>Sendlane</span><span>Refunnel</span><span>Apptio</span><span>Outreach</span><span>Better Career</span><span>Sprout Social</span><span>TikTok Shop</span>
+          </div>
+          <div class="marquee-half" aria-hidden="true">
+            <span>Microsoft</span><span>Digitzs</span><span>Delevit</span><span>Oracle</span><span>Social Snowball</span><span>Attentive</span><span>Sendlane</span><span>Refunnel</span><span>Apptio</span><span>Outreach</span><span>Better Career</span><span>Sprout Social</span><span>TikTok Shop</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- founding client offer ---- -->
+    <div class="stats">
+      <div class="stat">
+        <p class="stat-v">3 months</p>
+        <p class="stat-c">Work with us for three months.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-v">Pay for 2</p>
+        <p class="stat-c">The first month's fee is waived.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-v">33.3%</p>
+        <p class="stat-c">Effective discount for founding clients.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script src="script.js"></script>
+</body>
+</html>
